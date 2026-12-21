@@ -1,7 +1,6 @@
 ---
 description: 個別の事例・障害・相談への回答を作るときは、casebook に類似事例がないか先に確認する
 trigger: model_decision
-globs: []
 ---
 
 # casebook-check
