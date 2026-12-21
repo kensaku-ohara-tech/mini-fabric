@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 変換元の .docx や一時ファイルはリポジトリに含めない
+*.docx
+~$*
+.tmp/
+
+# ローカル設定・秘密情報
+.env
+.env.*
+*.local.*

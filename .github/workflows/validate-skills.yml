@@ -1,0 +1,28 @@
+name: validate-skills
+
+on:
+  pull_request:
+    paths:
+      - ".agents/**"
+      - "scripts/validate_skills.py"
+      - ".github/workflows/validate-skills.yml"
+  push:
+    branches: [main]
+    paths:
+      - ".agents/**"
+      - "scripts/validate_skills.py"
+      - ".github/workflows/validate-skills.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate SKILL.md and rules
+        run: python3 scripts/validate_skills.py
